@@ -355,8 +355,8 @@ export const menu: Drink[] = [
     ingredients: [
       { ingredient: Ingredient.Titos, amount: "2 oz" },
       { ingredient: Ingredient.CaffeBorghetti, amount: "1/2 oz" },
-      { ingredient: Ingredient.ColdBrew, amount: "1 oz" },
-      { ingredient: Ingredient.SimpleSyrup, amount: "to taste" },
+      { ingredient: Ingredient.Espresso, amount: "1 oz" },
+      { ingredient: Ingredient.SimpleSyrup, amount: "1/2 oz" },
     ],
     notes: ["Coffee", "Sweet", "Rich"],
     color: "#3d2314",
@@ -369,7 +369,7 @@ export const menu: Drink[] = [
     ingredients: [
       { ingredient: Ingredient.RittenhouseRye, amount: "2 oz" },
       { ingredient: Ingredient.CaffeBorghetti, amount: "1/2 oz" },
-      { ingredient: Ingredient.ColdBrew, amount: "1 oz" },
+      { ingredient: Ingredient.Espresso, amount: "1 oz" },
       { ingredient: Ingredient.AmaroNonino, amount: "1/4 oz" },
       { ingredient: Ingredient.DemeraraSyrup, amount: "1/8 oz" },
       { ingredient: Ingredient.MoleBitters },
