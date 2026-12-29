@@ -292,7 +292,7 @@ const AgaveSyrup = registerIngredient({
 // ETC
 const Soda = registerIngredient({ name: "Soda", abv: 0 });
 const EggWhite = registerIngredient({ name: "Egg White", abv: 0 });
-const ColdBrew = registerIngredient({ name: "Cold Brew", abv: 0 });
+const Espresso = registerIngredient({ name: "Espresso", abv: 0 });
 
 // Vermouth
 const Vermouth = registerIngredient({ name: "Vermouth" });
@@ -354,7 +354,7 @@ export {
   CocchiDiTorino,
   Cointreau,
   Cynar,
-  ColdBrew,
+  Espresso,
   CremeDeCassis,
   CremeDeViolette,
   DarkRum,
